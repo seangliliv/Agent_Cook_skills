@@ -42,3 +42,4 @@ The agent should return a plan covering scope, technical design, affected files,
 ## Project status
 
 Version 1 is in progress. The first skill is `feature-planning`; the remaining skills and agent-specific plugin packaging are planned.
+Version 2 process with architecture design 
